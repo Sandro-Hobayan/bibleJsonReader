@@ -9,7 +9,7 @@ import java.util.Scanner;
 public class Main {
     public static void main(String[] args) throws IOException {
         // Read JSON file
-        String data = new String(Files.readAllBytes(Paths.get("./kjv.json")));
+        String data = new String(Files.readAllBytes(Paths.get("src/bible_versions/kjv.json")));
 
         // Parse as JSONObject first
         //pag ung json file na gagamitin mo ay nagsimula sa symbol na ganto {} JSONObject ang gagamitin, but pag nagsimula sa [] JSONArray ang gagamitin
