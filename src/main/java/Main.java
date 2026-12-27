@@ -22,8 +22,10 @@ public class Main {
         Scanner scanner = new Scanner(System.in);
         System.out.print("Enter book name: ");
         String targetBook = scanner.nextLine();
+
         System.out.print("Enter chapter: ");
         int targetChapter = scanner.nextInt();
+
         System.out.print("Enter verse: ");
         int targetVerse = scanner.nextInt();
 
